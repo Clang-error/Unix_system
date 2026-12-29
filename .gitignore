@@ -1,6 +1,9 @@
 # Compiled binaries
 !objects/.gitkeep
 
+#objects
+objects/
+
 #docs
 docs/
 
